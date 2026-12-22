@@ -34,6 +34,23 @@ the S1 acceptance criterion, and it holds for all 27 `FBCHUNKS` career saves in 
 standard save directory. The four `ProfOpts*` files are a different container and
 are rejected on magic, by design.
 
+## UE automation tests
+
+The same codec is vendored into the UE 5.9 module (`UE/Project_Geth`) and
+covered by two automation tests:
+
+- `ProjectGeth.SaveFormat.ContainerFraming`: CRC and container framing on a
+  single known-good save, plus a byte-exact round-trip of it.
+- `ProjectGeth.SaveFormat.DirectorySweep`: round-trips every save in the
+  save directory. With no saves present it reports itself skipped rather
+  than failed, so a clean checkout still runs green.
+
+Run headless with `UE/run_save_tests.bat` (override the engine path with
+`GETH_UE_ROOT`; the log lands in
+`UE/Project_Geth/Saved/GethSaveTests.log`). The S1-era marker-field edit
+check is not part of the UE suite; edit-path coverage lives in the
+standalone harness.
+
 ## Container layout
 
 ```
