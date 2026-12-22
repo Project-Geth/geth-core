@@ -1,4 +1,4 @@
-// Copyright Project Geth contributors.
+// Copyright (c) 2026 Ætherknot. SPDX-License-Identifier: MIT
 // UE 5.9 integration layer over the dependency-free MEA save codec.
 //
 // The codec itself (GethSaveFormat.h) is header-only, C++17 and has no engine

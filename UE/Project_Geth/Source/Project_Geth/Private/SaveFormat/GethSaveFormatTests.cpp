@@ -1,4 +1,4 @@
-// Copyright Project Geth contributors.
+// Copyright (c) 2026 Ætherknot. SPDX-License-Identifier: MIT
 // UE automation tests for the MEA save codec.
 //
 // Run with:

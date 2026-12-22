@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Ætherknot. SPDX-License-Identifier: MIT
 // Stage B round-trip harness: parse a real MEA save with geth_save.h,
 // re-emit it, and require byte equality against the input body plus
 // container-level checks (magic, lengths, CRCs).

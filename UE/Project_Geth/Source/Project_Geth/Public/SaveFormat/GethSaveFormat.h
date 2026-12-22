@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Ætherknot. SPDX-License-Identifier: MIT
 // Project Geth - MEA save format, C++ reference implementation.
 // Mirrors the IL-verified op sequence in docs/APPENDIX_SAVEDATA_SCHEMA.md v0.2.
 // Byte-exact round-trip target: the reference DLL fixed point (gen1).
