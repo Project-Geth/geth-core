@@ -23,7 +23,9 @@ Expected output for a passing file:
 
 ```
 BUILD_EXIT=0
-<path>: ver=1 metaCRC OK dataCRC OK agents=13 heaps=N bundles=M roundtrip diffs=0 first=-1 last=-1
+<path>: ver=1 metaCRC OK dataCRC OK agents=13 heaps=N bundles=M roundtrip diffs=0 first=-1 last=-1 parse=8760us emit=9933us
+AGG files=27 body_total=34.28MB parse_total=236533us emit_total=268193us parse_mean=8760us emit_mean=9933us parse_rate=144.9MB/s emit_rate=127.8MB/s
+PEAK_WORKING_SET_MB=12.9
 RT_EXIT=0
 ```
 
