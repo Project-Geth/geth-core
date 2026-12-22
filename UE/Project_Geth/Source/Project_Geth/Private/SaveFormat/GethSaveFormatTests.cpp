@@ -1,4 +1,4 @@
-// Copyright Krew. Project Geth.
+// Copyright Project Geth contributors.
 // UE automation tests for the MEA save codec.
 //
 // Run with:

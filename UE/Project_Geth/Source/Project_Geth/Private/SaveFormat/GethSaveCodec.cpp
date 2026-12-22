@@ -1,4 +1,4 @@
-// Copyright Krew. Project Geth.
+// Copyright Project Geth contributors.
 
 #include "SaveFormat/GethSaveCodec.h"
 #include "SaveFormat/GethSaveFormat.h"

@@ -1,4 +1,4 @@
-// Copyright Krew. Project Geth.
+// Copyright Project Geth contributors.
 // UE 5.9 integration layer over the dependency-free MEA save codec.
 //
 // The codec itself (GethSaveFormat.h) is header-only, C++17 and has no engine
