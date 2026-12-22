@@ -9,3 +9,21 @@ Desktop.ini
 .vs/
 .idea/
 *.swp
+
+# Build artifacts (saveformat harness)
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+
+# Unreal Engine intermediate/output
+Intermediate/
+Binaries/
+DerivedDataCache/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
