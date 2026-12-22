@@ -23,7 +23,9 @@ Desktop.ini
 Intermediate/
 Binaries/
 DerivedDataCache/
+Saved/
 *.sln
+*.slnx
 *.vcxproj
 *.vcxproj.filters
 *.vcxproj.user
